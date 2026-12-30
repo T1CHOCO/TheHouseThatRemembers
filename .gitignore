@@ -1,0 +1,23 @@
+# Unreal Engine 5 generated directories
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcworkspace
+*.xcodeproj
+*.log
+Content/Veyra/_Staging/
+UE5_AssetPack/
+__pycache__/
+*.pyc
+*.part
